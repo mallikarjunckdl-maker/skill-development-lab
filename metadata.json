@@ -1,0 +1,6 @@
+{
+  "name": "Quick Notes Tagger",
+  "description": "A modern full-stack note-taking and tagging workspace with JWT authentication, customizable color tags, search, filtering, archive, trash, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
